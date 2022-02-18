@@ -119,6 +119,10 @@ Or if you have many files you can use the wildcard `*`:
 gzip ~/MY_PROJECT/raw_data/*.fastq 
 ```
 
+### Samplesheet formatting
+
+After uploading files, you would need to add a csv samplesheet which is also located in the work directory. The template samplesheets are provided and more information is available on the readme page of each pipeline template repository. You can download the samplesheet using file transfer clients and edit the values using excel or any other spreadsheet applications.
+
 ## Running the script
 
 Navigate into the the analysis work directory.
