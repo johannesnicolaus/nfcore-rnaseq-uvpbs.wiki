@@ -93,7 +93,7 @@ git clone https://github.com/johannesnicolaus/nfcore-chipseq-atacseq-uvpbs.git M
 
 Where `MY_PROJECT` will be the new directory created containing the scripts required for analysis.
 
-Now that the directories are setup, we have to deposit the data to analyze. Data have to be in fastq.gz format.
+Now that the directories are setup, we have to deposit the data to analyze. Data should be in fastq.gz format.
 
 ## Preparing data for analysis
 
@@ -134,3 +134,15 @@ qsub run.sh
 ```
 
 Replace `run.sh` with the `.sh` file that you want to run
+
+To check the current run progress, you can use the following command:
+
+```shell
+qstat
+```
+
+This command will print you the current progress of the job, where the job name and user name will be shown along with the CPU time and the queue status `S` (R: running, Q: waiting to run)
+
+Errors and printed output files are produced in the `run.sh` script directory in the form of text files with the suffix `uv.ER` and `uv.OU` respectively.
+
+Nextflow also writes run logs on the same directory with the prefix `.nextflow.log.N`. 
