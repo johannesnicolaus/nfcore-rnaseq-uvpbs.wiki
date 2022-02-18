@@ -1,5 +1,3 @@
-# Step-by-step tutorial on running nf-core pipeline on the UV-PBS IPR computing cluster
-
 ## Setup
 
 Paper-based application is required for the issuance of IPR server login ID and pasword:
