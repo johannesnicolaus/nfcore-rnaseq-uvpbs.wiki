@@ -32,20 +32,20 @@ For Windows, WinSCP is often used for file transfer from local PC to the IPR ser
 Upon login, you should be at your current home directory.
 
 Some of the symbols used for relative directories:
-`.`: Current directory
-`~`: Home directory
-`..`: Up one level
+- `.`: Current directory
+- `~`: Home directory
+- `..`: Up one level
 
 Below are some of the most common commands using the command line:
-`cd DIR`: Change directory to the directory `DIR`
-`ls -al`: List all files in the current directory including hidden files
-`pwd`: Print current directory
-`mv a b`: Move file `a` to file `b`
-`cp a b`: Copy file `a` to file `b`
-`cat a`: Concatenate, prints file `a` to the current screen
-`head a`: Shows the first 10 lines of file `a`
-`tail a`: Shows the last 10 lines of file `a`
-`ctrl + c`: Kill the current process, can be used for example when you mistakenly used `cat` on a huge file
+- `cd DIR`: Change directory to the directory `DIR`
+- `ls -al`: List all files in the current directory including hidden files
+- `pwd`: Print current directory
+- `mv a b`: Move file `a` to file `b`
+- `cp a b`: Copy file `a` to file `b`
+- `cat a`: Concatenate, prints file `a` to the current screen
+- `head a`: Shows the first 10 lines of file `a`
+- `tail a`: Shows the last 10 lines of file `a`
+- `ctrl + c`: Kill the current process, can be used for example when you mistakenly used `cat` on a huge file
 
 ### Setting up Conda and Nextflow
 
