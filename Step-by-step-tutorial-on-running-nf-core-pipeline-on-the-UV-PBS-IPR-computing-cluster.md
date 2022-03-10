@@ -71,7 +71,7 @@ conda install -c bioconda nextflow
 To update nextflow if it is outdated
 
 ```shell
-conda update nextflow
+nextflow self-update
 ```
 
 ### Setting up the template directory for running analysis
